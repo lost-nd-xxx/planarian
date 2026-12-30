@@ -1,0 +1,11 @@
+profile/
+var/
+satori_savedata*
+yaya_variable.cfg
+*.bak
+*.psd
+*.nar
+updates2.dau
+/build/
+CLAUDE.md
+satori_savebackup*

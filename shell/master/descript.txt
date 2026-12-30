@@ -1,0 +1,32 @@
+charset,Shift_JIS
+
+craftman,nise / mkbt
+craftmanw,‚É‚¹ / mkbt
+name,master
+type,shell
+
+menu.background.bitmap.filename,menu_background.png
+menu.foreground.bitmap.filename,menu_foreground.png
+menu.sidebar.bitmap.filename,menu_sidebar.png
+
+menu.background.alignment,centertop
+menu.foreground.alignment,centertop
+
+sakura.balloon.offsetx,78
+sakura.balloon.offsety,65
+
+menu.foreground.font.color.r,255
+menu.foreground.font.color.g,200
+menu.foreground.font.color.b,200
+
+menu.background.font.color.r,255
+menu.background.font.color.g,255
+menu.background.font.color.b,255
+
+menu.disable.font.color.r,100
+menu.disable.font.color.g,100
+menu.disable.font.color.b,100
+
+menu.separator.color.r,200
+menu.separator.color.g,200
+menu.separator.color.b,200

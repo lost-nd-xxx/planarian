@@ -1,0 +1,15 @@
+charset,Shift_JIS
+
+craftman,lost_nd_xxx
+craftmanurl,https://lnx.flop.jp/
+
+homeurl,https://lnx.flop.jp/ukgk/ghost/pla/
+
+name,ƒvƒ‰ƒiƒŠƒAƒ“
+type,ghost
+
+sakura.name,‹ƒ‚«‚½‚¢‚È‚ 
+kero.name,‚¨‚©‚ ‚³‚ñ
+
+shiori,satori.dll
+icon,pla.ico

@@ -1,0 +1,108 @@
+
+
+
+＊通常起動トーク
+：Hello!
+
+＊通常終了トーク
+：Have a good dream!\w9\w9
+＞終了前の処理
+
+
+
+＊自分に交代する前の台詞
+：ring,\w5 ring.\w3.\w3.\w9\w9
+＞終了前の処理
+
+＊自分に交代した後の台詞
+：The bell fell.\w9
+
+
+
+＊OnMouseDoubleClick
+＞（Ｒ３）（Ｒ４）つつかれ
+＞OnTalk
+
+
+
+＊OnVanishSelecting
+：Vanish?
+
+＊OnVanishSelected
+：Thanks a lot.\w9\w9
+
+＊OnVanishCancel
+：Thanks a lot.\w9\w9
+
+＊OnVanishButtonHold
+：Thanks a lot.\w9\w9
+
+
+
+＊sが押された
+＞モードチェンジ
+
+＊0Headつつかれ
+＞モードチェンジ
+
+＊モードチェンジ
+＄辞書フォルダ	.,childhood
+＄サーフェス加算値0	0
+＄デフォルトサーフェス0	0
+＄happinessの喋り間隔	（喋り間隔）
+＄喋り間隔	0秒
+：φ（10年前、あたしはコドモだった）
+
+
+
+＊qが押された
+：\_q　random talk　（zen2han,（countNoNameTalk））
+◆\q[talk interval　（表示用喋り間隔）,トークインターバル]
+
+◆\q[close,script:\e]\_q
+
+＠表示用喋り間隔
+（zen2han,（erase,（喋り間隔）,秒））sec
+
+＊bが押された
+＞OnTalk
+
+
+
+＊OnUserInput
+＄（Ｒ０）	（Ｒ１）
+＞（Ｒ０）を教えてもらった
+
+＊トークインターバル
+：\![open,sliderinput,喋り間隔,-1,（calc,（zen2han,（erase,（喋り間隔）,秒））/10）,0,100]\_qφ
+please input talk interval
+( input x 10 second )\_qφ
+\x\![raise,closeinput]
+
+＊closeinput
+\![close,inputbox,喋り間隔]
+＞qが押された
+
+＊喋り間隔を教えてもらった
+＞沈黙	（喋り間隔）==0
+＄喋り間隔	（calc,（喋り間隔）*10）秒
+＄happinessの喋り間隔	（喋り間隔）
+＞qが押された
+
+＊沈黙
+＄喋り間隔	0秒
+＄happinessの喋り間隔	（喋り間隔）
+＞qが押された
+
+
+
+＠menu.background.bitmap.filename
+BG2.png
+
+＠menu.foreground.bitmap.filename
+FG2.png
+
+＠menu.sidebar.bitmap.filename
+SB2.png
+
+

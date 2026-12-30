@@ -1,0 +1,6 @@
+charset,Shift_JIS
+type,ghost
+name,ƒvƒ‰ƒiƒŠƒAƒ“
+directory,planarian
+balloon.directory,lunatic_planarian
+refresh,1
