@@ -1,15 +1,15 @@
-charset,Shift_JIS
+charset,UTF-8
 
 craftman,lost_nd_xxx
 craftmanurl,https://lnx.flop.jp/
 
 homeurl,https://lnx.flop.jp/ukgk/ghost/pla/
 
-name,ƒvƒ‰ƒiƒŠƒAƒ“
+name,ãƒ—ãƒ©ãƒŠãƒªã‚¢ãƒ³
 type,ghost
 
-sakura.name,‹ƒ‚«‚½‚¢‚È‚ 
-kero.name,‚¨‚©‚ ‚³‚ñ
+sakura.name,æ³£ããŸã„ãªã‚
+kero.name,ãŠã‹ã‚ã•ã‚“
 
 shiori,satori.dll
 icon,pla.ico

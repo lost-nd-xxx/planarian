@@ -1,3 +1,4 @@
+charset,UTF-8
 type,balloon
 name,lunatic planarian
 id,lunatic_planarian
@@ -16,7 +17,7 @@ validrect.bottom,-10
 wordwrappoint.x,-30
 wordwrappoint.y,0
 
-font.name,‚l‚r ƒSƒVƒbƒN
+font.name,ï¼­ï¼³ ã‚´ã‚·ãƒƒã‚¯
 font.height,12
 font.color.r,191
 font.color.g,191

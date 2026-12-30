@@ -1,6 +1,6 @@
-charset,Shift_JIS
+charset,UTF-8
 type,ghost
-name,ƒvƒ‰ƒiƒŠƒAƒ“
+name,ãƒ—ãƒ©ãƒŠãƒªã‚¢ãƒ³
 directory,planarian
 balloon.directory,lunatic_planarian
 refresh,1

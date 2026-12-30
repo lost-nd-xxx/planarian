@@ -1,7 +1,7 @@
-charset,Shift_JIS
+charset,UTF-8
 
 craftman,nise / mkbt
-craftmanw,‚É‚¹ / mkbt
+craftmanw,ã«ã› / mkbt
 name,master
 type,shell
 

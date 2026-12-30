@@ -1,86 +1,86 @@
 
-��b�������ꂽ
-��OnTalk
+＊bが押された
+＞OnTalk
 
-��OnMouseDoubleClick
-���i�q�R�j�i�q�S�j����
+＊OnMouseDoubleClick
+＞（Ｒ３）（Ｒ４）つつかれ
 
-��0Bust����
-��OnTalk
-
-
-
-���ʏ�N���g�[�N
-�F�i�ʏ�N���䎌���X�g�j
-
-���ʏ�N���䎌���X�g
-���܂ő����񂾂낤�c\w5�c\w5
+＊0Bustつつかれ
+＞OnTalk
 
 
 
-���ʏ�I���g�[�N
-�F�i�ʏ�I���䎌���X�g�j
-���I���O�̏���
+＊通常起動トーク
+：（通常起動台詞リスト）
 
-���ʏ�I���䎌���X�g
-���₷�݁B\w9\w9
-
-
-
-�������Ɍ�シ��O�̑䎌
-�F���Ƃ���B\w9\w9
-���I���O�̏���
-
-�������Ɍ�サ����̑䎌
-�F�ӂ��B\w9
+＠通常起動台詞リスト
+いつまで続くんだろう…\w5…\w5
 
 
 
-���V�F���ύX�䎌�O
-�F�i���݂̃V�F���j�ɒ��ւ����A\w5����������B\w9\w9
+＊通常終了トーク
+：（通常終了台詞リスト）
+＞終了前の処理
 
-���V�F���ύX�䎌��
-�F�i��O�̃V�F���j���璅�ւ�����A\w5����������B\w9
-
-
-
-��OnVanished
-��OnBoot
-
-��OnVanishSelecting
-�F�����ƐH�ׂĂ����̂ˁB\w9����ƁB\w9
-
-��OnVanishSelected
-�F�����܂��܂ł����B\w9\w9
-
-��OnVanishCancel
-�F�܂��H�ׂ܂��B\w9
+＠通常終了台詞リスト
+おやすみ。\w9\w9
 
 
 
-��s�������ꂽ
-�����[�h�`�F���W
+＊自分に交代する前の台詞
+：おといれ。\w9\w9
+＞終了前の処理
 
-��0Head����
-�����[�h�`�F���W
-
-�����[�h�`�F���W
-�������t�H���_	.,happiness
-���T�[�t�F�X���Z�l0	20
-���f�t�H���g�T�[�t�F�X0	20
-������Ԋu	�ihappiness�̒���Ԋu�j
-�F�Ӂi10�N��A���͐��E�҂ɂȂ����j
-
-��q�������ꂽ
-�F\_qrandom talk�@�izen2han,�icountNoNameTalk�j�j\_q
+＊自分に交代した後の台詞
+：ふう。\w9
 
 
 
-��menu.background.bitmap.filename
+＊シェル変更台詞前
+：（現在のシェル）に着替えるよ、\w5おかあさん。\w9\w9
+
+＊シェル変更台詞後
+：（一つ前のシェル）から着替えたよ、\w5おかあさん。\w9
+
+
+
+＊OnVanished
+＞OnBoot
+
+＊OnVanishSelecting
+：骨ごと食べてくれるのね。\w9やっと。\w9
+
+＊OnVanishSelected
+：おそまつさまでした。\w9\w9
+
+＊OnVanishCancel
+：まだ食べます。\w9
+
+
+
+＊sが押された
+＞モードチェンジ
+
+＊0Headつつかれ
+＞モードチェンジ
+
+＊モードチェンジ
+＄辞書フォルダ	.,happiness
+＄サーフェス加算値0	20
+＄デフォルトサーフェス0	20
+＄喋り間隔	（happinessの喋り間隔）
+：φ（10年後、私は聖職者になった）
+
+＊qが押された
+：\_qrandom talk　（zen2han,（countNoNameTalk））\_q
+
+
+
+＠menu.background.bitmap.filename
 menu_background.png
 
-��menu.foreground.bitmap.filename
+＠menu.foreground.bitmap.filename
 menu_foreground.png
 
-��menu.sidebar.bitmap.filename
+＠menu.sidebar.bitmap.filename
 menu_sidebar.png

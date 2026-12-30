@@ -1,6 +1,6 @@
-�ɂ��l�́u���N�����v��mkbt�l�́u�[�X�̎�l�v���g�p���Ă��܂��B
-http://albireo.watson.jp/�@�@Albreo
-http://wei.xxxxxxxx.jp/�@�@�@�t���c���F�[�g
+にせ様の「少年少女」とmkbt様の「深森の守人」を使用しています。
+http://albireo.watson.jp/　　Albreo
+http://wei.xxxxxxxx.jp/　　　逆光ツヴェート
 
-���j���[�摜�ɃE�B�L���f�B�A�E�R�����Y�̉摜���g�p���Ă��܂��B
+メニュー画像にウィキメディア・コモンズの画像を使用しています。
 http://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB:Moon.jpg

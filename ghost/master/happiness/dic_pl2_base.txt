@@ -1,108 +1,108 @@
 
 
 
-–’Êí‹N“®ƒg[ƒN
-FHello!
+ï¼Šé€šå¸¸èµ·å‹•ãƒˆãƒ¼ã‚¯
+ï¼šHello!
 
-–’ÊíI—¹ƒg[ƒN
-FHave a good dream!\w9\w9
-„I—¹‘O‚Ìˆ—
-
-
-
-–©•ª‚ÉŒğ‘ã‚·‚é‘O‚Ì‘äŒ
-Fring,\w5 ring.\w3.\w3.\w9\w9
-„I—¹‘O‚Ìˆ—
-
-–©•ª‚ÉŒğ‘ã‚µ‚½Œã‚Ì‘äŒ
-FThe bell fell.\w9
+ï¼Šé€šå¸¸çµ‚äº†ãƒˆãƒ¼ã‚¯
+ï¼šHave a good dream!\w9\w9
+ï¼çµ‚äº†å‰ã®å‡¦ç†
 
 
 
-–OnMouseDoubleClick
-„i‚q‚Rji‚q‚Sj‚Â‚Â‚©‚ê
-„OnTalk
+ï¼Šè‡ªåˆ†ã«äº¤ä»£ã™ã‚‹å‰ã®å°è©
+ï¼šring,\w5 ring.\w3.\w3.\w9\w9
+ï¼çµ‚äº†å‰ã®å‡¦ç†
+
+ï¼Šè‡ªåˆ†ã«äº¤ä»£ã—ãŸå¾Œã®å°è©
+ï¼šThe bell fell.\w9
 
 
 
-–OnVanishSelecting
-FVanish?
-
-–OnVanishSelected
-FThanks a lot.\w9\w9
-
-–OnVanishCancel
-FThanks a lot.\w9\w9
-
-–OnVanishButtonHold
-FThanks a lot.\w9\w9
+ï¼ŠOnMouseDoubleClick
+ï¼ï¼ˆï¼²ï¼“ï¼‰ï¼ˆï¼²ï¼”ï¼‰ã¤ã¤ã‹ã‚Œ
+ï¼OnTalk
 
 
 
-–s‚ª‰Ÿ‚³‚ê‚½
-„ƒ‚[ƒhƒ`ƒFƒ“ƒW
+ï¼ŠOnVanishSelecting
+ï¼šVanish?
 
-–0Head‚Â‚Â‚©‚ê
-„ƒ‚[ƒhƒ`ƒFƒ“ƒW
+ï¼ŠOnVanishSelected
+ï¼šThanks a lot.\w9\w9
 
-–ƒ‚[ƒhƒ`ƒFƒ“ƒW
-«‘ƒtƒHƒ‹ƒ_	.,childhood
-ƒT[ƒtƒFƒX‰ÁZ’l0	0
-ƒfƒtƒHƒ‹ƒgƒT[ƒtƒFƒX0	0
-happiness‚Ì’‚èŠÔŠu	i’‚èŠÔŠuj
-’‚èŠÔŠu	0•b
-FƒÓi10”N‘OA‚ ‚½‚µ‚ÍƒRƒhƒ‚‚¾‚Á‚½j
+ï¼ŠOnVanishCancel
+ï¼šThanks a lot.\w9\w9
+
+ï¼ŠOnVanishButtonHold
+ï¼šThanks a lot.\w9\w9
 
 
 
-–q‚ª‰Ÿ‚³‚ê‚½
-F\_q@random talk@izen2han,icountNoNameTalkjj
-Ÿ\q[talk interval@i•\¦—p’‚èŠÔŠuj,ƒg[ƒNƒCƒ“ƒ^[ƒoƒ‹]
+ï¼ŠsãŒæŠ¼ã•ã‚ŒãŸ
+ï¼ãƒ¢ãƒ¼ãƒ‰ãƒã‚§ãƒ³ã‚¸
 
-Ÿ\q[close,script:\e]\_q
+ï¼Š0Headã¤ã¤ã‹ã‚Œ
+ï¼ãƒ¢ãƒ¼ãƒ‰ãƒã‚§ãƒ³ã‚¸
 
-—•\¦—p’‚èŠÔŠu
-izen2han,ierase,i’‚èŠÔŠuj,•bjjsec
+ï¼Šãƒ¢ãƒ¼ãƒ‰ãƒã‚§ãƒ³ã‚¸
+ï¼„è¾æ›¸ãƒ•ã‚©ãƒ«ãƒ€	.,childhood
+ï¼„ã‚µãƒ¼ãƒ•ã‚§ã‚¹åŠ ç®—å€¤0	0
+ï¼„ãƒ‡ãƒ•ã‚©ãƒ«ãƒˆã‚µãƒ¼ãƒ•ã‚§ã‚¹0	0
+ï¼„happinessã®å–‹ã‚Šé–“éš”	ï¼ˆå–‹ã‚Šé–“éš”ï¼‰
+ï¼„å–‹ã‚Šé–“éš”	0ç§’
+ï¼šÏ†ï¼ˆ10å¹´å‰ã€ã‚ãŸã—ã¯ã‚³ãƒ‰ãƒ¢ã ã£ãŸï¼‰
 
-–b‚ª‰Ÿ‚³‚ê‚½
-„OnTalk
+
+
+ï¼ŠqãŒæŠ¼ã•ã‚ŒãŸ
+ï¼š\_qã€€random talkã€€ï¼ˆzen2han,ï¼ˆcountNoNameTalkï¼‰ï¼‰
+â—†\q[talk intervalã€€ï¼ˆè¡¨ç¤ºç”¨å–‹ã‚Šé–“éš”ï¼‰,ãƒˆãƒ¼ã‚¯ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒ«]
+
+â—†\q[close,script:\e]\_q
+
+ï¼ è¡¨ç¤ºç”¨å–‹ã‚Šé–“éš”
+ï¼ˆzen2han,ï¼ˆerase,ï¼ˆå–‹ã‚Šé–“éš”ï¼‰,ç§’ï¼‰ï¼‰sec
+
+ï¼ŠbãŒæŠ¼ã•ã‚ŒãŸ
+ï¼OnTalk
 
 
 
-–OnUserInput
-i‚q‚Oj	i‚q‚Pj
-„i‚q‚Oj‚ğ‹³‚¦‚Ä‚à‚ç‚Á‚½
+ï¼ŠOnUserInput
+ï¼„ï¼ˆï¼²ï¼ï¼‰	ï¼ˆï¼²ï¼‘ï¼‰
+ï¼ï¼ˆï¼²ï¼ï¼‰ã‚’æ•™ãˆã¦ã‚‚ã‚‰ã£ãŸ
 
-–ƒg[ƒNƒCƒ“ƒ^[ƒoƒ‹
-F\![open,sliderinput,’‚èŠÔŠu,-1,icalc,izen2han,ierase,i’‚èŠÔŠuj,•bjj/10j,0,100]\_qƒÓ
+ï¼Šãƒˆãƒ¼ã‚¯ã‚¤ãƒ³ã‚¿ãƒ¼ãƒãƒ«
+ï¼š\![open,sliderinput,å–‹ã‚Šé–“éš”,-1,ï¼ˆcalc,ï¼ˆzen2han,ï¼ˆerase,ï¼ˆå–‹ã‚Šé–“éš”ï¼‰,ç§’ï¼‰ï¼‰/10ï¼‰,0,100]\_qÏ†
 please input talk interval
-( input x 10 second )\_qƒÓ
+( input x 10 second )\_qÏ†
 \x\![raise,closeinput]
 
-–closeinput
-\![close,inputbox,’‚èŠÔŠu]
-„q‚ª‰Ÿ‚³‚ê‚½
+ï¼Šcloseinput
+\![close,inputbox,å–‹ã‚Šé–“éš”]
+ï¼qãŒæŠ¼ã•ã‚ŒãŸ
 
-–’‚èŠÔŠu‚ğ‹³‚¦‚Ä‚à‚ç‚Á‚½
-„’¾–Ù	i’‚èŠÔŠuj==0
-’‚èŠÔŠu	icalc,i’‚èŠÔŠuj*10j•b
-happiness‚Ì’‚èŠÔŠu	i’‚èŠÔŠuj
-„q‚ª‰Ÿ‚³‚ê‚½
+ï¼Šå–‹ã‚Šé–“éš”ã‚’æ•™ãˆã¦ã‚‚ã‚‰ã£ãŸ
+ï¼æ²ˆé»™	ï¼ˆå–‹ã‚Šé–“éš”ï¼‰==0
+ï¼„å–‹ã‚Šé–“éš”	ï¼ˆcalc,ï¼ˆå–‹ã‚Šé–“éš”ï¼‰*10ï¼‰ç§’
+ï¼„happinessã®å–‹ã‚Šé–“éš”	ï¼ˆå–‹ã‚Šé–“éš”ï¼‰
+ï¼qãŒæŠ¼ã•ã‚ŒãŸ
 
-–’¾–Ù
-’‚èŠÔŠu	0•b
-happiness‚Ì’‚èŠÔŠu	i’‚èŠÔŠuj
-„q‚ª‰Ÿ‚³‚ê‚½
+ï¼Šæ²ˆé»™
+ï¼„å–‹ã‚Šé–“éš”	0ç§’
+ï¼„happinessã®å–‹ã‚Šé–“éš”	ï¼ˆå–‹ã‚Šé–“éš”ï¼‰
+ï¼qãŒæŠ¼ã•ã‚ŒãŸ
 
 
 
-—menu.background.bitmap.filename
+ï¼ menu.background.bitmap.filename
 BG2.png
 
-—menu.foreground.bitmap.filename
+ï¼ menu.foreground.bitmap.filename
 FG2.png
 
-—menu.sidebar.bitmap.filename
+ï¼ menu.sidebar.bitmap.filename
 SB2.png
 
 
