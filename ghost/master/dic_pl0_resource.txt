@@ -16,15 +16,15 @@
 
 ＊sakura.portalsites
 配布サイト
-http://lnx.flop.jp/
+https://lnx.flop.jp/
 
 ＊sakura.portalsites
 更新履歴
-https://lost-nd-xxx.hateblo.jp/category/%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E6%9B%B4%E6%96%B0%EF%BC%9A%E3%83%97%E3%83%A9%E3%83%8A%E3%83%AA%E3%82%A2%E3%83%B3
+https://github.com/lost-nd-xxx/planarian/releases
 
 ＊sakura.portalsites
 メールフォーム
-http://lnx.flop.jp/form/postmail.html
+https://lnx.flop.jp/form/postmail.html
 
 ＊sakura.portalsites
 メールへのお返事

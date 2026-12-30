@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,プラナリアン
+uuid,NhwPGMs0mI7f+FG/q8oDXQ==
+sakura.name,泣きたいなあ
+kero.name,おかあさん
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/planarian/main/
+languages,Japanese
+tags,r15,original,female,serious,dark

@@ -4,7 +4,8 @@ name,lunatic planarian
 id,lunatic_planarian
 craftman,lost_nd_xxx
 craftmanurl,http://lnx.flop.jp/
-homeurl,http://lnx.flop.jp/ukgk/balloon/lunatic_planarian/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/planarian/main/lunatic_planarian/
+readme.charset,UTF-8
 
 origin.x,14
 origin.y,8
