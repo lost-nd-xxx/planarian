@@ -1,5 +1,5 @@
 charset,UTF-8
-file,.ukagaka/descript.txt742eb0f12e5e7a641bfbf1c1c020d5eesize=340date=2012-12-21T00:00:00
+file,.ukagaka/descript.txt6e28afe7006faf0ef0a5c9d2aac532easize=364date=2012-12-21T00:00:00
 file,.ukagaka/icon.pngc4fa3580f3562a988dd3d7198c5d705csize=59014date=2012-12-21T00:00:00
 file,.ukagaka/preview/sakura.pnge35c6b60e0f130d1abd26f0f9e1313dfsize=53319date=2012-12-21T00:00:00
 file,delete.txte0f330c6c6dc6f6311f4123e0544ad68size=656date=2012-12-21T00:00:00
@@ -17,7 +17,7 @@ file,ghost/master/satori.dll0ed0e7ae9616e4a2dbd15c89ff7a560csize=991232date=2
 file,ghost/master/satori_conf.txt4e7e3ded83abffa27ae115b6981569desize=420date=2012-12-21T00:00:00
 file,ghost/master/satori_license.txt078ffc36f3374648bf523ae197f4765csize=944date=2012-12-21T00:00:00
 file,install.txtfbf99ec1ee4667dbf80c21a5144e84b1size=121date=2012-12-21T00:00:00
-file,readme.txt103c08640f2f95112a04850c0f234a9fsize=2167date=2012-12-21T00:00:00
+file,readme.txt0633974ba94b8a8c745d40c176705a15size=2194date=2012-12-21T00:00:00
 file,shell/master/BG2.png6776460889adc2b5d92793223f1f80c6size=144740date=2012-12-21T00:00:00
 file,shell/master/FG2.pnge160f71a98c7e8354db97a83c3803d94size=72967date=2012-12-21T00:00:00
 file,shell/master/SB2.png49a8caf249d3dfcaa15422aaa7f8124fsize=1171date=2012-12-21T00:00:00
